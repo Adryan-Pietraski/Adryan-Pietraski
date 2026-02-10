@@ -11,6 +11,7 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
 
 ### 🛠️ Linguagens e Tecnologias
 
+
 <img 
     align="left" 
     alt="HTML"
@@ -116,7 +117,7 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
     style="padding-right: 10px;" 
     src="./icon.svg/Firebase.svg" 
 />
-       
+<br>       
  
 
 <br/>
