@@ -99,7 +99,7 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
     title="Postgresql" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="./icon.svg/Postgresql.svg" 
+    src="./icon.svg/postgresql.svg" 
 /> 
 <img 
     align="left" 
@@ -107,7 +107,7 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
     title="Dbeaver" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="./icon.svg/Dbeaver.svg" 
+    src="./icon.svg/dbeaver.svg" 
 />
 <img 
     align="left" 
@@ -115,7 +115,7 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
     title="Firebase" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="./icon.svg/Firebase.svg" 
+    src="./icon.svg/firebase.svg" 
 />
 <br>       
  
