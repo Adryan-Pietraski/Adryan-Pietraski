@@ -1,4 +1,4 @@
-# 👨‍💻 Adryan Pietraski
+# 👨‍💻 Adryan Molinar Pietraski
 
 **FullStack Developer**
 
@@ -62,14 +62,6 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
 /> 
 <img 
     align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
     alt="Tailwind" 
     title="Tailwind"
     width="30px" 
@@ -119,34 +111,7 @@ Este é um dos meus projetos publicados. Caso fique interessado e queira visitar
 />
 <br>       
  
-
 <br/>
-<br/>
-
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <!-- Estatísticas gerais -->
-  <img 
-    height="180em" 
-    src="https://github-readme-stats-five-silk-g4efd1vivm.vercel.app/api?username=Adryan-Pietraski&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&locale=pt-br" 
-    alt="Estatísticas GitHub"
-  />
-  
-  <!-- Linguagens mais usadas -->
-  <img 
-    height="180em" 
-    src="https://github-readme-stats-five-silk-g4efd1vivm.vercel.app/api/top-langs/?username=Adryan-Pietraski&layout=compact&theme=tokyonight&langs_count=8&count_private=true" 
-    alt="Linguagens mais usadas"
-  />
-</p>
-
-<p align="center">
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Adryan-Pietraski&theme=tokyonight" 
-    alt="GitHub Streak"
-  />
-</p>
 
 ---
 
