@@ -6,11 +6,11 @@ Sou natural de Campo Grande - MS e formado em Análise e Desenvolvimento de Sist
 
 Sou apaixonado por tecnologia e estou sempre em busca de novos desafios e mais conhecimento.
 
-### 🚀 O que venho construindo
+### 🚀 O que eu já construí
 
 - **Portal de Serviços OAB/MS** (React) — SPA com um motor de formulários config-driven que sustenta 45 tipos de requerimento diferentes, sem duplicar componentes
 - **Ecossistema de APIs OAB/MS** (Node.js/Express) — autenticação, protocolos, anexo de documentos (GED), consulta de endereços e cobrança bancária (boleto/PIX via API do Banco do Brasil), todas rodando sobre um banco SQL Server legado compartilhado
-- **Portal de Agendamento Parlatório OAB/MS** (React/Node.js) — Portal web de gerenciamento de agendamento de reuniões Parlatórios  
+- **Portal de Agendamento de Parlatórios** (React + Node.js) — sistema web integrado à API do Google Calendar, com criação automática de reuniões via Google Meet, validações de disponibilidade e notificações por e-mail sobre o status do agendamento
 - **[PksTech](https://pkstech.xyz.br/)** — meu projeto pessoal de desenvolvimento de sites, apps e soluções digitais sob demanda. Dá uma olhada se tiver curiosidade!
 
 ---
@@ -37,8 +37,8 @@ Sou apaixonado por tecnologia e estou sempre em busca de novos desafios e mais c
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Adryan-Pietraski&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" />
-  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Adryan-Pietraski&layout=compact&hide_border=true&cache_seconds=86400" />
+  <img height="165em" src="https://github-readme-stats-five-silk-g4efd1vivm.vercel.app/api?username=Adryan-Pietraski&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&cache_seconds=86400" />
+  <img height="165em" src="https://github-readme-stats-five-silk-g4efd1vivm.vercel.app/api/top-langs/?username=Adryan-Pietraski&layout=compact&hide_border=true&count_private=true&cache_seconds=86400" />
 </p>
 
 ---
