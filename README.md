@@ -1,124 +1,53 @@
 # 👨‍💻 Adryan Molinar Pietraski
 
-**FullStack Developer**
+**Desenvolvedor Full-Stack** | Node.js · Express · React
 
-Me chamo Adryan Molinar Pietraski, tenho 20 anos e sou natural de Campo Grande - MS. Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio. Atualmente trabalho na Ordem dos Advogados do Brasil – OAB/MS. Sou apaixonado por tecnologia e estou sempre em busca de novos desafios e mais conhecimento.
+Sou natural de Campo Grande - MS e formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio de Sá. Atualmente trabalho como desenvolvedor full-stack na **OAB/MS (Ordem dos Advogados do Brasil – Seccional Mato Grosso do Sul)**, onde arquitetei e mantenho um ecossistema de APIs REST em Node.js e o Portal de Serviços em React que atendem milhares de advogados — cadastro, autenticação, protocolos, gestão documental e cobrança bancária.
 
-Este é um dos meus projetos publicados. Caso fique interessado e queira visitar, fique à vontade!  
-👉 **[PksTech](https://pkstech.xyz.br/)**
+Sou apaixonado por tecnologia e estou sempre em busca de novos desafios e mais conhecimento.
+
+### 🚀 O que venho construindo
+
+- **Portal de Serviços OAB/MS** (React) — SPA com um motor de formulários config-driven que sustenta 45 tipos de requerimento diferentes, sem duplicar componentes
+- **Ecossistema de APIs OAB/MS** (Node.js/Express) — autenticação, protocolos, anexo de documentos (GED), consulta de endereços e cobrança bancária (boleto/PIX via API do Banco do Brasil), todas rodando sobre um banco SQL Server legado compartilhado
+- **Portal de Agendamento Parlatório OAB/MS** (React/Node.js) — Portal web de gerenciamento de agendamento de reuniões Parlatórios  
+- **[PksTech](https://pkstech.xyz.br/)** — meu projeto pessoal de desenvolvimento de sites, apps e soluções digitais sob demanda. Dá uma olhada se tiver curiosidade!
 
 ---
 
 ### 🛠️ Linguagens e Tecnologias
 
+<p align="left">
+  <img alt="HTML" title="HTML" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+  <img alt="CSS" title="CSS" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+  <img alt="JavaScript" title="JavaScript" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+  <img alt="React" title="React" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+  <img alt="Node.js" title="Node.js" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
+  <img alt="Express" title="Express" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
+  <img alt="Python" title="Python" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img alt="Flutter" title="Flutter" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
+  <img alt="SQL Server" title="SQL Server" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
+  <img alt="PostgreSQL" title="PostgreSQL" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+  <img alt="Docker" title="Docker" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+  <img alt="Git" title="Git" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+</p>
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Nodejs"
-    title="Nodejs" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="./icon.svg/nodejs.svg" 
-/> 
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
+---
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Postgresql"
-    title="Postgresql" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="./icon.svg/postgresql.svg" 
-/> 
-<img 
-    align="left" 
-    alt="Dbeaver"
-    title="Dbeaver" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="./icon.svg/dbeaver.svg" 
-/>
-<img 
-    align="left" 
-    alt="Firebase"
-    title="Firebase" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="./icon.svg/firebase.svg" 
-/>
-<br>       
- 
-<br/>
+### 📊 GitHub Stats
+
+<p align="left">
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Adryan-Pietraski&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" />
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Adryan-Pietraski&layout=compact&hide_border=true&cache_seconds=86400" />
+</p>
 
 ---
 
 ### 📫 Conecte-se comigo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adryan-pietraski-938b80334/)   
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adryan-pietraski-938b80334/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adryan-Pietraski)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pkstech.xyz.br/)
 
 ---
 
